@@ -6,13 +6,7 @@ import { SiFiverr } from "react-icons/si";
 
 export const dynamic = "force-static";
 
-const nav = [
-  { name: "Projects", href: "/projects" },
-  {
-    name: "Resume",
-    href: "https://utfs.io/f/YJilwUmdv7MfrCWZPxlFqfHJ0EhViwZmMsYQeyR5lo3Ct1zA",
-  },
-];
+const nav = [{ name: "Projects", href: "/projects" }];
 
 const socials = [
   {

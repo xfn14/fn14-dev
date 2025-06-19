@@ -10,6 +10,14 @@ export const dynamic = "force-static";
 
 const projectsData = [
   {
+    id: 0,
+    title: "Meals Planner",
+    description: "Plan, organize, and enjoy meals together with your group.",
+    image: "/meals-planner.png",
+    github: "https://github.com/xfn14/meals-planner",
+    website: "https://mp.fn14.dev/",
+  },
+  {
     id: 1,
     title: "What-Todo",
     description: "Keep track of tasks and know what todo.",
