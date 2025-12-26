@@ -1,10 +1,10 @@
 "use client";
 
-import { useState } from "react";
-import { Project, ProjectCard } from "./(components)/project-card";
-import { ProjectModal } from "./(components)/project-modal";
 import LogoSVG from "@/components/logo";
 import Link from "next/link";
+import { useState } from "react";
+import { type Project, ProjectCard } from "./(components)/project-card";
+import { ProjectModal } from "./(components)/project-modal";
 
 export const dynamic = "force-static";
 
@@ -40,6 +40,14 @@ const projectsData = [
     image: "/fstp.png",
     github: "https://github.com/xfn14/fstp",
     website: null,
+  },
+  {
+    id: 4,
+    title: "JsonLogic Playground",
+    description: "An online playground for testing JsonLogic rules.",
+    image: "/jsonLogic.png",
+    github: "https://github.com/xfn14/json-logic",
+    website: "https://json-logic.fn14.dev/",
   },
 ];
 
